@@ -1,19 +1,16 @@
 ---
-
-type: knowledge  
-domain:  
-mastery: 0  
-target_mastery: 4  
-status: not-started  
-last_reviewed:  
-tags:
-
-- appsec
-    
-
+type: knowledge
+domain:
+mastery: 0
+target_mastery: 4
+status: not-started
+last_reviewed:
+tags: [appsec]
 ---
-Every technical knowledge page should follow a consistent structure. This ensures you develop Principal-level understanding rather than merely collecting definitions.
+
 # Topic Name
+
+> Copy this template when creating any new knowledge page. Create the page **inside the domain folder it belongs to**, then fill in the frontmatter. The domain README already links to it.
 
 ## 1. Executive Summary
 
@@ -50,17 +47,11 @@ Design decisions, trust assumptions, scalability, limitations, and trade-offs.
 ## 9. Principal-Level Perspective
 
 - How can this vulnerability class be eliminated systematically?
-    
 - How can controls be standardized across engineering teams?
-    
 - What should be automated?
-    
 - How can control effectiveness be validated?
-    
 - What are the business and operational trade-offs?
-    
 - How should residual risk be managed?
-    
 
 ## 10. Practical Examples
 
@@ -94,7 +85,7 @@ Relevant standards, specifications, research, and authoritative documentation.
 
 ## 16. Related Knowledge
 
-Internal Obsidian links.
+Internal links (domain README, sibling topics, playbooks, templates).
 
 ## 17. Personal Notes and Experience
 
